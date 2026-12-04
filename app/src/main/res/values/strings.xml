@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">TechSupport</string>
+    <string name="subtitulo_main">Incidencias técnicas registradas</string>
+    <string name="nueva_incidencia">Nueva incidencia</string>
+    <string name="detalle_incidencia">Detalle de la incidencia</string>
+    <string name="hint_titulo">Título de la incidencia</string>
+    <string name="hint_equipo">Equipo o aula</string>
+    <string name="hint_descripcion">Descripción</string>
+    <string name="tipo_incidencia">Tipo de incidencia</string>
+    <string name="guardar_incidencia">Guardar incidencia</string>
+    <string name="incidencia_guardada">Incidencia guardada</string>
+    <string name="campo_obligatorio">Campo obligatorio</string>
+    <string name="selecciona_imagen">Selecciona una imagen para la incidencia</string>
+    <string name="pendiente">Pendiente</string>
+    <string name="resuelta">Resuelta</string>
+    <string name="marcar_resuelta">Marcar como resuelta</string>
+    <string name="marcar_pendiente">Marcar como pendiente</string>
+    <string name="imagen_incidencia">Imagen de la incidencia</string>
+</resources>
